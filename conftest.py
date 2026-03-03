@@ -40,11 +40,6 @@ def mock_ingredient():
     return ingredient
 
 @pytest.fixture
-def burger_with_bun(burger, mock_bun):
-    burger.set_buns(mock_bun)
-    return burger
-
-@pytest.fixture
 def burger_with_ingredients(burger, mock_bun, mock_filling, mock_sauce):
     burger.set_buns(mock_bun)
     burger.add_ingredient(mock_filling)
